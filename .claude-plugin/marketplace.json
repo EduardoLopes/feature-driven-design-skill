@@ -7,14 +7,14 @@
   },
   "metadata": {
     "description": "Feature-driven code design (Vertical Slice Architecture + DDD) for your coding agent.",
-    "version": "0.2.0"
+    "version": "0.2.1"
   },
   "plugins": [
     {
       "name": "edur",
       "source": "./",
       "description": "Feature-driven code design: place, scaffold, review, map, migrate and enforce code under Vertical Slice Architecture + DDD, citing a single authoritative guide.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "author": { "name": "Eduardo Lopes" },
       "homepage": "https://github.com/EduardoLopes/feature-driven-design-skill",
       "license": "MIT",
