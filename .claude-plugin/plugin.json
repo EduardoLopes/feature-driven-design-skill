@@ -1,0 +1,10 @@
+{
+  "name": "edur",
+  "description": "Feature-driven code design: place, scaffold, review, map, migrate and enforce code under Vertical Slice Architecture + DDD, citing a single authoritative guide.",
+  "version": "0.2.0",
+  "author": { "name": "Eduardo Lopes", "email": "EduardoLopesDS@gmail.com" },
+  "homepage": "https://github.com/EduardoLopes/feature-driven-design-skill",
+  "repository": "https://github.com/EduardoLopes/feature-driven-design-skill",
+  "license": "MIT",
+  "keywords": ["architecture", "vertical-slice", "ddd", "feature-driven", "code-design"]
+}
