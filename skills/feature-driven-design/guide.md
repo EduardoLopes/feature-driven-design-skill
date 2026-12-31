@@ -87,7 +87,7 @@ Once a project adopts the guide, Part I applies as a whole.
 
 Some rules in Part I leave a detail to the project, such as where shared cache keys live (§A6.1). Those sections name the options, and the choice is recorded like any other convention.
 
-**A convention may tighten an architectural rule, never loosen it.** A project may ban cross-domain foreign keys everywhere. It may not allow cross-domain imports.
+**A convention may tighten an architectural rule, never loosen it.** A project may ban cross-domain foreign keys everywhere. It cannot allow cross-domain imports.
 
 ## A3. Core Principles
 
